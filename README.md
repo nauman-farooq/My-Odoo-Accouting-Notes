@@ -36,3 +36,5 @@ https://www.odoo.com/slides/slide/6834/share
 
 Video 02 - Update your chart of accounts
 
+1 - Chart of Accounts > Allow Reconciliation (Toggle):
+This enables the reconciliation of journal items that hit this account with open bank transactions.
